@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37216.2 d17.14
+VisualStudioVersion = 17.14.37216.2
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cs-record-shop", "cs-record-shop\cs-record-shop.csproj", "{C6AA329E-8D8D-4856-8AFD-4817E6F0A10B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "record-shop.tests", "record-shop.tests\record-shop.tests.csproj", "{B4C876A9-8727-4490-AEC1-0328FBE36A11}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{C6AA329E-8D8D-4856-8AFD-4817E6F0A10B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C6AA329E-8D8D-4856-8AFD-4817E6F0A10B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C6AA329E-8D8D-4856-8AFD-4817E6F0A10B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C876A9-8727-4490-AEC1-0328FBE36A11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C876A9-8727-4490-AEC1-0328FBE36A11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C876A9-8727-4490-AEC1-0328FBE36A11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C876A9-8727-4490-AEC1-0328FBE36A11}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
