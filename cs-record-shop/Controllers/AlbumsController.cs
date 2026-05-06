@@ -7,9 +7,9 @@ namespace cs_record_shop.Controllers
     [Route("[controller]")]
     public class AlbumsController : ControllerBase
     {
-        private readonly IAlbumsService _albumService;
+        private readonly IAlbumService _albumService;
 
-        public AlbumsController(IAlbumsService albumService)
+        public AlbumsController(IAlbumService albumService)
         {
             _albumService = albumService;
         }
