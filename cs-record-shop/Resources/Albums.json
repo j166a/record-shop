@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "Me Against the World",
+    "artist": "Tupac Shakur",
+    "releaseYear": 1995,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 2,
+    "title": "E. 1999 Eternal",
+    "artist": "Bone Thugs-N-Harmony",
+    "releaseYear": 1995,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 3,
+    "title": "All Eyez on Me",
+    "artist": "Tupac Shakur",
+    "releaseYear": 1996,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 4,
+    "title": "Life After Death",
+    "artist": "The Notorious B.I.G.",
+    "releaseYear": 1997,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 5,
+    "title": "Life After Death",
+    "artist": "The Notorious B.I.G.",
+    "releaseYear": 1997,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 6,
+    "title": "Illmatic",
+    "artist": "Nas",
+    "releaseYear": 1994,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 7,
+    "title": "Get Rich or Die Tryin’",
+    "artist": "50 Cent",
+    "releaseYear": 2003,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 8,
+    "title": "Straight Outta Compton",
+    "artist": "N.W.A",
+    "releaseYear": 1988,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 9,
+    "title": "2001",
+    "artist": "Dr. Dre",
+    "releaseYear": 1998,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 10,
+    "title": "The Chronic",
+    "artist": "Dr. Dre",
+    "releaseYear": 1992,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 11,
+    "title": "Ready to Die",
+    "artist": "The Notorious B.I.G.",
+    "releaseYear": 1994,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 12,
+    "title": "36 Chambers",
+    "artist": "Dr. Dre",
+    "releaseYear": 1992,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 13,
+    "title": "The Infamous",
+    "artist": "Mobb Deep",
+    "releaseYear": 1995,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 14,
+    "title": "The Marshall Mathers LP",
+    "artist": "Eminem",
+    "releaseYear": 2000,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 15,
+    "title": "Let’s Get It: Thug Motivation 101",
+    "artist": "Young Jeezy",
+    "releaseYear": 2005,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 16,
+    "title": "The Don Killuminati: The 7 Day Theory",
+    "artist": "Tupac Shakur",
+    "releaseYear": 1992,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 17,
+    "title": "Cypress Hill",
+    "artist": "Cypress Hill",
+    "releaseYear": 1991,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 18,
+    "title": "Diplomatic Immunity",
+    "artist": "The Diplomats",
+    "releaseYear": 2003,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 19,
+    "title": "The Chronic",
+    "artist": "Dr. Dre",
+    "releaseYear": 1992,
+    "genre": "Rap / Hip-Hop"
+  },
+  {
+    "id": 20,
+    "title": "The Documentary",
+    "artist": "The Game",
+    "releaseYear": 2005,
+    "genre": "Rap / Hip-Hop"
+  }
+]
