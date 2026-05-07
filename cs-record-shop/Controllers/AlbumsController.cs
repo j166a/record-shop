@@ -1,4 +1,5 @@
-﻿using cs_record_shop.Services;
+﻿using cs_record_shop.DataModels;
+using cs_record_shop.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace cs_record_shop.Controllers
@@ -19,6 +20,20 @@ namespace cs_record_shop.Controllers
         {
             var albums = _albumService.FetchAllAlbums();
             return Ok(albums); 
+        }
+
+        [HttpPost]
+        public IActionResult PostNewAlbum(Album newAlbum)
+        {
+            var albums = _albumService.AddAnotherAlbum(newAlbum);
+            return Created("/albums", albums); 
+        }
+
+        [HttpGet("{id}")]
+        public IActionResult GetAlbumById(int id)
+        {
+            var album = _albumService.FetchAlbumById(id);
+            return Ok(album);
         }
     }
 }
