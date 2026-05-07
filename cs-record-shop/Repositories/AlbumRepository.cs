@@ -39,6 +39,9 @@ namespace cs_record_shop.Repositories
 
         }
 
-
+        public Album FindAlbumById(int id)
+        {
+            return _dbContext.Albums.FirstOrDefault(a => a.Id == id);
+        }
     }
 }
