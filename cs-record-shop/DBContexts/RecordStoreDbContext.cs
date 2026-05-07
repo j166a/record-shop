@@ -23,7 +23,6 @@ namespace cs_record_shop.Databases
             {
                 base.OnModelCreating(modelBuilder);
                 var albums = Utils.GetFileContent<Album>(_filePath);
-                //albums.ForEach(a => Console.WriteLine(a.Title));
 
                 modelBuilder.Entity<Album>().HasData(albums);
             }
