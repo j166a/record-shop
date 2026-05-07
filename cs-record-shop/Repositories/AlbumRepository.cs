@@ -10,6 +10,8 @@ namespace cs_record_shop.Repositories
     public interface IAlbumRepository
     {
         public List<Album> FindAllAlbums();
+        public Album AddNewAlbum(Album newAlbum);
+        public Album FindAlbumById(int id);
     }
 
     public class AlbumRepository : IAlbumRepository
@@ -28,7 +30,7 @@ namespace cs_record_shop.Repositories
         {
             return _dbContext.Albums.ToList();
         }
-        public Album PostAnotherAlbum(Album newAlbum)
+        public Album AddNewAlbum(Album newAlbum)
         {
             _dbContext.Albums.Add(newAlbum);
             _dbContext.SaveChanges();
