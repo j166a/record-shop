@@ -6,6 +6,8 @@ namespace cs_record_shop.Services
     public interface IAlbumService
     {
         public List<Album> FetchAllAlbums();
+        public Album AddAnotherAlbum(Album newAlbum);
+        public Album FetchAlbumById(int id);
 
     }
     public class AlbumService : IAlbumService
@@ -20,6 +22,15 @@ namespace cs_record_shop.Services
         public List<Album> FetchAllAlbums()
         {
             return _albumRepository.FindAllAlbums();
+        }
+        public Album AddAnotherAlbum(Album newAlbum)
+        {
+            return _albumRepository.AddNewAlbum(newAlbum);
+        }
+
+        public Album FetchAlbumById(int id)
+        {
+            return _albumRepository.FindAlbumById(id);
         }
     }
 }
