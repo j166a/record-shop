@@ -1,7 +1,7 @@
 ﻿using cs_record_shop.DataModels;
 using Microsoft.EntityFrameworkCore;
 
-namespace cs_record_shop.Databases
+namespace cs_record_shop.DBContexts
 {
 
 
